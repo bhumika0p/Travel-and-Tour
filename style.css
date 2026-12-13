@@ -1,0 +1,382 @@
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+header {
+    background-color: #064e3b;
+    padding: 15px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    display: block;
+    font-size: 13px;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #facc15;
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    height: 550px;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #facc15;
+    color: black;
+
+    padding: 12px 25px;
+    text-decoration: none;
+
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #eab308;
+    transform: scale(1.05);
+}
+
+
+/* =================================
+   COMMON SECTION STYLING
+================================= */
+
+section {
+    padding: 60px 8%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #064e3b;
+}
+
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about {
+    text-align: center;
+    background-color: #f0fdf4;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* =================================
+   DESTINATIONS SECTION
+================================= */
+
+.destinations {
+    background-color: white;
+}
+
+.destination-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+    background-color: #f9fafb;
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+
+    text-align: center;
+    padding-bottom: 20px;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px;
+    color: #064e3b;
+    font-size: 22px;
+}
+
+.card p {
+    padding: 0 15px;
+}
+
+
+/* =================================
+   SERVICES SECTION
+================================= */
+
+.services {
+    background-color: #f0fdf4;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-box {
+    background-color: white;
+
+    width: 250px;
+    padding: 30px 20px;
+
+    text-align: center;
+    border-radius: 10px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+.service-box:hover {
+    transform: translateY(-5px);
+}
+
+.service-box h3 {
+    color: #064e3b;
+    margin-bottom: 15px;
+}
+
+
+/* =================================
+   CONTACT SECTION
+================================= */
+
+.contact {
+    text-align: center;
+    background-color: white;
+}
+
+.contact p {
+    margin-bottom: 15px;
+}
+
+.contact form {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 13px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    font-size: 15px;
+    outline: none;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: #064e3b;
+}
+
+.contact textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.contact button {
+    background-color: #064e3b;
+    color: white;
+
+    border: none;
+    padding: 13px 30px;
+
+    border-radius: 5px;
+    cursor: pointer;
+
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.contact button:hover {
+    background-color: #047857;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background-color: #064e3b;
+    color: white;
+
+    text-align: center;
+    padding: 25px;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    .nav-links li {
+        margin: 8px;
+    }
+
+    .hero {
+        height: 450px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+
+    .destination-container,
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card,
+    .service-box {
+        width: 100%;
+        max-width: 350px;
+    }
+
+}
